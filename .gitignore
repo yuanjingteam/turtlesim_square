@@ -1,5 +1,12 @@
+# 构建产物
+build/
+install/
+log/
+
 # Python 缓存
+__pycache__/
 *.py[cod]
+.pytest_cache/
 
 # 虚拟环境
 .venv/
@@ -9,4 +16,6 @@
 .idea/
 
 # ROS 录制文件
+*.bag
 *.db3
+*.mov
