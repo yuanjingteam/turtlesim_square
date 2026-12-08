@@ -1,0 +1,12 @@
+# Python 缓存
+*.py[cod]
+
+# 虚拟环境
+.venv/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# ROS 录制文件
+*.db3
